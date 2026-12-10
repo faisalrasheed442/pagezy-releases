@@ -275,7 +275,7 @@ Each file reopens at the page, zoom and layout you left it at. You can also open
 
 ![The page bar under the pages: previous and next page, page number, zoom, page layout and night pages](images/read-statusbar.png)
 
-1. **Page.** Use **‹** and **›**, or type a page number (or a page label such as "iv") and press Enter. **Ctrl+G** puts the cursor here.
+1. **Page.** Use **‹** and **›**, or type a page number (or a page label such as "iv") and press Enter. When the file has page labels, what you type is looked up as a label first, as in other PDF readers, then as a page number. **Ctrl+G** puts the cursor here.
 2. **Zoom.** Use **−** and **+**, or choose **Automatic**, **Fit width**, **Fit page**, **Actual size** or a percentage. You can type any percentage. **Automatic** (the default) fits the page to the window's width but never makes it bigger than its actual size, so pages don't blow up on a wide screen.
 3. **Page layout** ([see below](#page-layouts)).
 4. **Night pages** ([section 11](#11-comfortable-reading)).
@@ -1520,7 +1520,7 @@ Choose a format from **Export**, press **Ctrl+E**, or use Home › **PDF to Word
 4. **Pagezy found**: columns, tables, headings, a running header and footer (and where it goes, for example into the Word header) and scanned pages. A scanned page has no text of its own: leave **Recognize text on scanned pages** ticked and Pagezy reads its words while it exports, so a scanned table becomes a real Excel table. Without it, recognize the pages first ([section 35](#35-make-a-scan-searchable)).
 5. **Pages**: all, the current page, or **Choose pages…** (for example `1-3, 7`).
 6. **Smart layout** finds tables, titles, pictures, headers and footers more reliably, including tables without lines and tables whose cells wrap onto several lines. It needs two layout models, a one-time download of about 131 MB that only happens when you click **Download…**; Pagezy checks every file before it uses it, and nothing from your documents is sent. It adds about a second per page.
-7. **More options** for the chosen format. For Word: **Pictures and drawings**, **Tables as Word tables** and **Keep PDF page breaks**. For Excel: one sheet per table, per page, or for the whole document, and **Detect numbers**. For images: resolution, colour, JPEG quality and **All pages in one TIFF file**.
+7. **More options** for the chosen format. For Word: **Pictures and drawings**, **Tables as Word tables** and **Keep PDF page breaks**. For Excel: one sheet per table, per page, or for the whole document, and **Detect numbers**. For images: resolution, colour, JPEG quality and **All pages in one TIFF file**. Very large pages are capped in size; the window then shows the resolution and pixel size you really get, and each picture is tagged with it. When pictures with the same names already exist, the new set is saved as "name (2)" instead of replacing them.
 8. **Open when done**, then **Export to Word** (the button names the format). Choose where to save; a green bar then offers **Open** and **Show in folder**.
 
 In every format, columns are read in order, a hyphen at the end of a line is removed when it splits one word (and kept in words such as "well-known"), lists keep their indents, and charts and diagrams drawn in the PDF come out as pictures.
@@ -1885,7 +1885,7 @@ Open **Settings** with the gear button or **Ctrl+,**. Changes apply straight awa
 | Page | What you can set |
 |---|---|
 | **General** | **Reopen the files I had open** · **Keep the original as name.orig.pdf** when you save an edited file · how often a **recovery copy** is saved · how many **Recent files** to remember |
-| **Appearance** | **Theme** (Light or Dark) · **Text size** of Pagezy itself · **Night pages** · **Smooth text for LCD screens** · **Darker, crisper letters** for small text that looks thin or grey |
+| **Appearance** | **Theme** (Light or Dark) · **Text size** of Pagezy itself · **Night pages** · **Smooth text for LCD screens** · **Sharp, crisp letters**: small text is fitted to the screen's pixels so it reads solid and clear instead of soft or grey |
 | **Reading** | The **Zoom** (**Automatic**, Fit width, Fit page or Actual size) and **Page layout** that files open with the first time · **Vim-style keys** (j and k to scroll, g and G for the first and last page) · **Ask before opening web links** · **Protected view** (off, files from the internet, or every file) |
 | **Editing & spelling** | **Underline misspelled words as I type**, the spelling **Language**, and the **Words you added** to your dictionary · **Allow cover & replace** ([section 15](#15-edit-text-and-pictures)) |
 | **Comments** | Your **Author name** · the **Highlight colour** the Highlight tool starts with |
